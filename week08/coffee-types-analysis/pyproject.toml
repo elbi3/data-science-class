@@ -1,0 +1,22 @@
+[project]
+name = "coffee-types-analysis"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "elbi3", email = "ellbi3@fastmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "notebook>=7.6.6",
+    "pandas>=3.1.2",
+    "seaborn>=0.13.2",
+]
+
+[project.scripts]
+coffee-types-analysis = "coffee_types_analysis:main"
+
+[build-system]
+requires = ["uv_build>=0.13.4,<0.14.0"]
+build-backend = "uv_build"
