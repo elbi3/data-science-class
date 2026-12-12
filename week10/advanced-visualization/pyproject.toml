@@ -1,0 +1,23 @@
+[project]
+name = "advanced-visualization"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "elbi3", email = "ellbi3@fastmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "notebook>=7.6.6",
+    "pandas>=3.1.2",
+    "plotly>=7.2.0",
+    "seaborn>=0.13.2",
+]
+
+[project.scripts]
+advanced-visualization = "advanced_visualization:main"
+
+[build-system]
+requires = ["uv_build>=0.13.4,<0.14.0"]
+build-backend = "uv_build"
